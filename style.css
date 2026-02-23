@@ -1,0 +1,198 @@
+.logout-btn {
+padding:6px 12px;
+background:red;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+margin-left:10px;
+}
+
+#serviceDetails {
+margin-top:20px;
+padding:15px;
+background:white;
+color:black;
+border-radius:10px;
+}
+
+body{
+margin:0;
+font-family:Arial;
+text-align:center;
+color:white;
+}
+
+header{
+padding:15px;
+background:black;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero, .page{
+padding:40px;
+}
+
+img{
+width:80%;
+max-width:700px;
+border-radius:20px;
+margin:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* page colors */
+.home{ background:#ff7f50; }
+.about{ background:#6a5acd; }
+.service{ background:#20b2aa; }
+.contact{ background:#ff69b4; }
+
+.cards{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+color:black;
+padding:15px;
+border-radius:15px;
+width:250px;
+}
+.hero img {
+width: 400px;   /* size change here */
+height: auto;
+border-radius: 20px;
+}
+.contact-img {
+  width: 200px;
+  height: auto;
+  border-radius: 10px;
+}
+.about-img {
+  width: 250px;
+  height: auto;
+  border-radius: 10px;
+}
+.card button{
+margin-top:10px;
+padding:8px;
+border:none;
+background:#ff69b4;
+color:white;
+border-radius:6px;
+cursor:pointer;
+}
+/* Service page background */
+body.service {
+    background: linear-gradient(135deg, #fdfbfb, #ebedee);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Cards layout */
+.cards {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+/* Card design */
+.card {
+    width: 300px;
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+/* Images */
+.card img {
+    width: 100%;
+    border-radius: 12px;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Buttons */
+button {
+    margin-top: 10px;
+    padding: 10px 18px;
+    border: none;
+    background: #ff6f91;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff3d6d;
+    transform: scale(1.05);
+}
+
+/* TEXT STYLE (important part 🔥) */
+.card p {
+    margin-top: 12px;
+    padding: 12px;
+    background: #fff7fb;
+    border-left: 4px solid #ff6f91;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #333;
+    line-height: 1.6;
+    text-align: left;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Smooth text animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.page h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-top: 20px;
+    background: linear-gradient(90deg, #ff6f91, #ff9671, #ffc75f);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+    letter-spacing: 1px;
+    animation: glow 2s infinite alternate;
+}
+
+/* soft glow animation */
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px rgba(255,111,145,0.4);
+    }
+    to {
+        text-shadow: 0 0 15px rgba(255,111,145,0.9);
+    }
+}
+
+

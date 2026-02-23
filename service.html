@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Services</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="service">
+
+<header>
+<h1>🐾 PetAura</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="service.html">Services</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="page">
+<h2>Our Services</h2>
+
+<div class="cards">
+
+<!-- Grooming -->
+<div class="card">
+<img src="https://images.ctfassets.net/rt5zmd3ipxai/3Ug2KAjZyv0NydshuqUd1u/89525f52917f217ca0500ed2dfc056f9/AdobeStock_187718984.jpeg?fit=fill&fm=webp&h=480&w=782&q=72">
+<h3>Grooming</h3>
+<button onclick="showGrooming()">View Process</button>
+<p id="groomingText"></p>
+</div>
+
+<!-- Health Care -->
+<div class="card">
+<img src="https://tse4.mm.bing.net/th/id/OIP.QxEexbk_ltMPRYKcWWt3VAHaE8?rs=1&pid=ImgDetMain&o=7&rm=3">
+<h3>Health Care</h3>
+<button onclick="showHealth()">View Process</button>
+<p id="healthText"></p>
+</div>
+
+<!-- Pet Sitting -->
+<div class="card">
+<img src="https://petparentsbrand.com/cdn/shop/articles/9bfe1191-9c1b-436c-b596-3a270e41d2d7_large_9b0613dc-81c9-4b5f-b638-45c51180a7a6_1200x1200.png?v=1704303122">
+<h3>Pet Sitting</h3>
+<button onclick="showSitting()">View Process</button>
+<p id="sittingText"></p>
+</div>
+
+</div>
+</section>
+
+<script>
+function showGrooming(){
+document.getElementById("groomingText").innerHTML = `
+Pamper your pet with a gentle, stress-free grooming experience. From deep coat brushing and warm bubble baths to stylish breed cuts and nail care — we make your pet look fresh, fluffy, and fabulous. Clean pet, happy heart!<br><br>
+✨ Because your pet deserves to shine.
+`;
+}
+
+function showHealth(){
+document.getElementById("healthText").innerHTML = `
+Complete wellness support to keep tails wagging strong. Regular health checks, ear & dental care, hygiene treatments, and expert attention ensure your furry friend stays active, safe, and healthy every day.<br><br>
+✨ Healthy pets live happier lives.
+`;
+}
+
+function showSitting(){
+document.getElementById("sittingText").innerHTML = `
+Going out? We stay in. Loving companionship, playtime, walks, feeding, and cuddles — your pet enjoys comfort, safety, and attention just like family. Zero stress. Only tail wags.<br><br>
+✨ We treat them like our own.
+`;
+}
+</script>
+
+</body>
+</html>
